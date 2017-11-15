@@ -57,10 +57,10 @@ Welcome to the wallpaper wiki!
              ]
         }
 
-配置好.wallpaper.conf文件后
+配置好.wallpaper.conf文件后，进行安装
 ## 安装
   
- 在终端中进入wallpaper-1.0.0.sh存放的路径下，执行
+ 在终端中进入wallpaper-1.0.0.sh文件存放的路径下，执行
   
      # sh wallpaper-1.0.0.sh
   在桌面上生成“动态壁纸”的快捷图标，双击这个图标，第一张壁纸立即切换，每隔10秒切换下一张 （因为上面.wallpaper.conf配置文件中配置"intervals": "10"），所以每隔10秒切换下一张图片。
