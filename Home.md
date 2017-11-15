@@ -29,7 +29,7 @@ Welcome to the wallpaper wiki!
  
 
 ”intervals“：图片循环显示的时间，以秒为单位。
- 如果想增加本地或FTP上的图片文件夹，就在directorys下 的中括号“[]”内添加，例如添加
+ 如果想增加本地或FTP上的图片文件夹，就在directorys下 的中括号“[]”内添加，例如添加：
  
 
                 ,{
