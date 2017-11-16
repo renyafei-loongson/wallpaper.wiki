@@ -57,7 +57,10 @@ Welcome to the wallpaper wiki!
              ]
         }
 
-配置好.wallpaper.conf文件后，进行安装
+修改/usr/share/backgrounds/f21/default/f21.xml权限：
+
+   `# chmod 777  /usr/share/backgrounds/f21/default/f21.xml`
+
 ## 安装
   
  在终端中进入wallpaper-1.0.0.sh文件存放的路径下，执行
