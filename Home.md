@@ -34,7 +34,7 @@ Welcome to the wallpaper wiki!
 *       配置FTP上的图片："type": "url"
 *       "value":"图片的路径"
 
- 如果想增加本地或FTP上的图片文件夹，就在“directorys”下 的中括号“[]”内添加，例如添加：
+ 如果想增加本地或FTP上的图片文件夹，就在“directorys”下 的中括号“[]”内添加，例如添加本地图片文件夹：
  
                 ,{
                         "type": "directory",
