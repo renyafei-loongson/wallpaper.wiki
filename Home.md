@@ -36,7 +36,7 @@ Welcome to the wallpaper wiki!
                         "type": "directory",
                         "value": "/usr/share/backgrounds/mate/desktop"
                 }
-  ## 如果继续添加：注意逗号,一点要有
+  ## 如果继续添加：注意逗号,一定要有
    如果是本机的图片路径："type": "directory",
 
    如果是FTP上的图片路径："type": "url"，
