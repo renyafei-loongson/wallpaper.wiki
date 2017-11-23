@@ -4,17 +4,17 @@ Welcome to the wallpaper wiki!
  ## 安装环境
     龙芯Fedora21
  ## 下载文件
- 下载wallpaper-1.0.0.sh文件
+ 下载wallpaper-1.0.1.sh文件
  ## 安装方法
  切换到管理员
 
      # su
        (输入密码)
 
-进入到wallpaper-1.0.0.sh文件的存放路径下
+进入到wallpaper-1.0.1.sh文件的存放路径下
 
-     # cd <wallpaper-1.0.0.sh保存路径下>
-     # sh wallpaper-1.0.0.sh
+     # cd <wallpaper-1.0.1.sh保存路径下>
+     # sh wallpaper-1.0.1.sh
 
  ## 运行效果
   1. 第一张壁纸立即切换，每隔10秒切换下一张图片。
