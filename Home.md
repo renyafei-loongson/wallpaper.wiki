@@ -16,9 +16,10 @@ Welcome to the wallpaper wiki!
      # cd <wallpaper-1.0.0.sh保存路径下>
      # sh wallpaper-1.0.0.sh
 
+ ## 运行效果
+  1. 第一张壁纸立即切换，每隔10秒切换下一张图片。
+  2. Alt+Ctrl+l  切换到用户锁定界面，界面的背景图片立即变为第一张壁纸图片。
  ## 配置方法
-
-     在执行 # sh wallpaper-1.0.0.sh  后 ， 
 
   重新打开一个终端进入到普通用户（例如loongson）的目录下
 
@@ -37,6 +38,4 @@ Welcome to the wallpaper wiki!
                         "value": "/usr/share/backgrounds/mate/desktop"
                 }
  
- ## 运行效果
-  1. 第一张壁纸立即切换，每隔10秒切换下一张图片。
-  2. Alt+Ctrl+l  切换到用户锁定界面，界面的背景图片立即变为第一张壁纸图片。  
+  
