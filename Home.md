@@ -38,4 +38,22 @@ Welcome to the wallpaper wiki!
                         "value": "/usr/share/backgrounds/mate/desktop"
                 }
  
+  ## 执行"python changeconfig.py"
+  如果修改了配置文件.wallpaper.conf文件，执行
+
+       # python changeconfig.py
+
+  执行效果才会立即生效。
+  安装wallpaper-1.0.1.sh时，
+
+  把changeconfig.py放到了系统文件的/opt/wallpaper/目录下，
+
+  打开另一个终端，进入到/opt/wallpaper/目录下，
   
+     # cd /opt/wallpaper/
+   
+  执行：
+
+     # python changeconfig.py 
+
+  运行效果会立即生效。
