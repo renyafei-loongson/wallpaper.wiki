@@ -43,7 +43,7 @@ Welcome to the wallpaper wiki!
 
        # python changeconfig.py
 
-  执行效果才会立即生效。
+  运行效果才会立即生效。
   安装wallpaper-1.0.1.sh时，
 
   把changeconfig.py放到了系统文件的/opt/wallpaper/目录下，
